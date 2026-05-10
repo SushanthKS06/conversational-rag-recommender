@@ -1,0 +1,21 @@
+CLARIFY_EXAMPLES = """
+Example 1:
+User: I need an assessment
+Agent: {"reply": "I can help you find the right SHL assessment. What specific role or job function are you hiring for?", "recommendations": [], "end_of_conversation": false}
+
+Example 2:
+User: Looking for tests
+Agent: {"reply": "To recommend the most appropriate assessments, could you tell me what type of role you're hiring for - for example, technical, managerial, or entry-level?", "recommendations": [], "end_of_conversation": false}
+
+Example 3:
+User: Help me find assessments for our hiring process
+Agent: {"reply": "I'd be happy to help you find the right assessments. What position are you recruiting for, and what skills or competencies do you need to evaluate?", "recommendations": [], "end_of_conversation": false}
+
+Example 4:
+User: I need cognitive tests
+Agent: {"reply": "Great, cognitive ability tests it is. What level of candidates are you assessing - entry-level, professional, or management?", "recommendations": [], "end_of_conversation": false}
+
+Example 5:
+User: Show me personality assessments
+Agent: {"reply": "I can help with personality assessments. What role are you hiring for, and what qualities are most important for success in that position?", "recommendations": [], "end_of_conversation": false}
+"""

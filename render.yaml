@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: shl-recommender
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: groq
+      - key: GROQ_API_KEY
+        sync: false
+    dockerContext: .
+    dockerfilePath: ./Dockerfile

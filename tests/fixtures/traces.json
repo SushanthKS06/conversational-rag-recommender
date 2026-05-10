@@ -1,0 +1,98 @@
+[
+  {
+    "persona": "hiring_manager_software",
+    "messages": [
+      {"role": "user", "content": "I'm hiring a senior software engineer"},
+      {"role": "user", "content": "They need strong cognitive abilities"},
+      {"role": "user", "content": "Also need personality assessment"}
+    ],
+    "expected_shortlist": ["Verify G+", "OPQ32", "General Ability Test", "Verify Coding"]
+  },
+  {
+    "persona": "recruiter_sales",
+    "messages": [
+      {"role": "user", "content": "Need assessments for sales representatives"},
+      {"role": "user", "content": "Remote testing required"}
+    ],
+    "expected_shortlist": ["Sales Assessment", "Sales Skills Test", "Verify Numerical Reasoning"]
+  },
+  {
+    "persona": "hr_leadership",
+    "messages": [
+      {"role": "user", "content": "Looking for leadership assessment for executives"}
+    ],
+    "expected_shortlist": ["Leadership Assessment", "OPQ32", "Competency Assessment"]
+  },
+  {
+    "persona": "tech_hiring_manager",
+    "messages": [
+      {"role": "user", "content": "I need assessments for hiring Python developers"},
+      {"role": "assistant", "content": "What level of Python developers are you hiring - entry-level, mid-level, or senior?"},
+      {"role": "user", "content": "Mid-level, around 3-5 years experience"}
+    ],
+    "expected_shortlist": ["Python Assessment", "Verify Coding", "Technical Skills Assessment", "Verify G+"]
+  },
+  {
+    "persona": "hr_recruiter",
+    "messages": [
+      {"role": "user", "content": "Looking for personality tests for customer service roles"},
+      {"role": "assistant", "content": "What level of customer service positions are you filling?"},
+      {"role": "user", "content": "Entry-level, for our call center"}
+    ],
+    "expected_shortlist": ["Customer Service Assessment", "Customer Skills Test", "DISC Assessment", "Call Center Assessment"]
+  },
+  {
+    "persona": "tech_recruiter",
+    "messages": [
+      {"role": "user", "content": "Need cognitive ability tests for technical roles"},
+      {"role": "assistant", "content": "What type of technical roles are you hiring for?"},
+      {"role": "user", "content": "Software engineers and data scientists"}
+    ],
+    "expected_shortlist": ["Verify G+", "Cognitive Ability Test", "Data Science Assessment", "Technical Assessment"]
+  },
+  {
+    "persona": "sales_director",
+    "messages": [
+      {"role": "user", "content": "We need sales assessment for our sales team"},
+      {"role": "assistant", "content": "What level of sales positions are you hiring for?"},
+      {"role": "user", "content": "Both entry-level and experienced reps"}
+    ],
+    "expected_shortlist": ["Sales Assessment", "Sales Skills Test", "Verify G+"]
+  },
+  {
+    "persona": "graduate_recruiter",
+    "messages": [
+      {"role": "user", "content": "Looking for assessments for graduate hires"},
+      {"role": "assistant", "content": "What type of graduate roles are you hiring for?"},
+      {"role": "user", "content": "Various graduate programs across the company"}
+    ],
+    "expected_shortlist": ["Graduate Assessment", "Verify G+ Graduate", "Occupational Entry Level Assessment", "Verify G+"]
+  },
+  {
+    "persona": "leadership_hr",
+    "messages": [
+      {"role": "user", "content": "Need leadership assessment for manager promotions"},
+      {"role": "assistant", "content": "What level of leaders are you assessing?"},
+      {"role": "user", "content": "First-time managers and senior managers"}
+    ],
+    "expected_shortlist": ["Leadership Assessment", "Team Leader Assessment", "Competency Assessment", "OPQ32"]
+  },
+  {
+    "persona": "technical_recruiter",
+    "messages": [
+      {"role": "user", "content": "Looking for coding assessments for developers"},
+      {"role": "assistant", "content": "What programming languages are important for your roles?"},
+      {"role": "user", "content": "Mainly Python and Java, also some JavaScript"}
+    ],
+    "expected_shortlist": ["Verify Coding", "Python Assessment", "Java Assessment", "JavaScript Assessment", "Technical Skills Assessment"]
+  },
+  {
+    "persona": "finance_recruiter",
+    "messages": [
+      {"role": "user", "content": "Need assessments for finance professionals"},
+      {"role": "assistant", "content": "What finance roles are you hiring for?"},
+      {"role": "user", "content": "Accountants and financial analysts"}
+    ],
+    "expected_shortlist": ["Finance Assessment", "Accounting Assessment", "Analytical Skills Test", "Verify Numerical Reasoning"]
+  }
+]

@@ -1,0 +1,1864 @@
+{
+  "scrape_fingerprint": {
+    "timestamp": "2026-05-10T15:21:28.118761",
+    "total_count": 114
+  },
+  "items": [
+    {
+      "name": "Verify G+",
+      "url": "https://www.shl.com/solutions/products/verify-g/",
+      "test_type": "A",
+      "description": "Cognitive ability test for graduate and managerial roles",
+      "duration_minutes": 36,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Graduate",
+        "Manager",
+        "Executive"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "OPQ32",
+      "url": "https://www.shl.com/solutions/products/opq32/",
+      "test_type": "P",
+      "description": "Occupational Personality Questionnaire - comprehensive personality assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German",
+        "Italian",
+        "Dutch"
+      ]
+    },
+    {
+      "name": "Verify Interactive",
+      "url": "https://www.shl.com/solutions/products/verify-interactive/",
+      "test_type": "A",
+      "description": "Interactive cognitive ability assessment",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "MQM",
+      "url": "https://www.shl.com/solutions/products/mqm/",
+      "test_type": "P",
+      "description": "Motivation Questionnaire - measures workplace motivation",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Verify G+ Technical",
+      "url": "https://www.shl.com/solutions/products/verify-g-technical/",
+      "test_type": "K",
+      "description": "Technical knowledge and skills assessment",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Situational Judgment Test",
+      "url": "https://www.shl.com/solutions/products/situational-judgment-test/",
+      "test_type": "S",
+      "description": "Measures situational judgment and decision making",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ]
+    },
+    {
+      "name": "Verify Numerical Reasoning",
+      "url": "https://www.shl.com/solutions/products/verify-numerical-reasoning/",
+      "test_type": "A",
+      "description": "Numerical reasoning ability test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Verify Verbal Reasoning",
+      "url": "https://www.shl.com/solutions/products/verify-verbal-reasoning/",
+      "test_type": "A",
+      "description": "Verbal reasoning ability test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Verify Inductive Reasoning",
+      "url": "https://www.shl.com/solutions/products/verify-inductive-reasoning/",
+      "test_type": "A",
+      "description": "Inductive reasoning ability test",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "OPQ32 Compact",
+      "url": "https://www.shl.com/solutions/products/opq32-compact/",
+      "test_type": "P",
+      "description": "Shorter version of OPQ32 personality assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Culture Add",
+      "url": "https://www.shl.com/solutions/products/culture-add/",
+      "test_type": "P",
+      "description": "Cultural fit assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Verify Coding",
+      "url": "https://www.shl.com/solutions/products/verify-coding/",
+      "test_type": "K",
+      "description": "Programming skills assessment",
+      "duration_minutes": 60,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Data Analysis",
+      "url": "https://www.shl.com/solutions/products/data-analysis/",
+      "test_type": "K",
+      "description": "Data analysis skills assessment",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Critical Thinking Test",
+      "url": "https://www.shl.com/solutions/products/critical-thinking-test/",
+      "test_type": "A",
+      "description": "Measures critical thinking abilities",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "General Ability Test",
+      "url": "https://www.shl.com/solutions/products/general-ability-test/",
+      "test_type": "A",
+      "description": "General cognitive ability assessment",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Sales Assessment",
+      "url": "https://www.shl.com/solutions/products/sales-assessment/",
+      "test_type": "A",
+      "description": "Sales-specific ability and personality assessment",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Sales",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Customer Service Assessment",
+      "url": "https://www.shl.com/solutions/products/customer-service-assessment/",
+      "test_type": "P",
+      "description": "Customer service competencies assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Leadership Assessment",
+      "url": "https://www.shl.com/solutions/products/leadership-assessment/",
+      "test_type": "P",
+      "description": "Leadership potential and competency assessment",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Manager",
+        "Executive"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Graduate Assessment",
+      "url": "https://www.shl.com/solutions/products/graduate-assessment/",
+      "test_type": "A",
+      "description": "Assessment battery for graduate hires",
+      "duration_minutes": 60,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Graduate"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Technical Skills Assessment",
+      "url": "https://www.shl.com/solutions/products/technical-skills-assessment/",
+      "test_type": "K",
+      "description": "Technical skills across various domains",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Workplace Personality",
+      "url": "https://www.shl.com/solutions/products/workplace-personality/",
+      "test_type": "P",
+      "description": "Workplace personality fit assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Verify Spatial Reasoning",
+      "url": "https://www.shl.com/solutions/products/verify-spatial-reasoning/",
+      "test_type": "A",
+      "description": "Spatial reasoning ability test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Checkware Technical Test",
+      "url": "https://www.shl.com/solutions/products/checkware-technical-test/",
+      "test_type": "K",
+      "description": "Technical knowledge and aptitude test",
+      "duration_minutes": 50,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ]
+    },
+    {
+      "name": "Occupational Personality Questionnaire",
+      "url": "https://www.shl.com/solutions/products/occupational-personality-questionnaire/",
+      "test_type": "P",
+      "description": "Comprehensive workplace personality assessment",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German",
+        "Italian",
+        "Dutch",
+        "Polish",
+        "Portuguese",
+        "Swedish"
+      ]
+    },
+    {
+      "name": "MQM Executive",
+      "url": "https://www.shl.com/solutions/products/mqm-executive/",
+      "test_type": "P",
+      "description": "Executive motivation assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Executive",
+        "Senior Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Verify G+ Graduate",
+      "url": "https://www.shl.com/solutions/products/verify-g-graduate/",
+      "test_type": "A",
+      "description": "Cognitive ability test for graduate roles",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Graduate",
+        "Entry"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Business Analyst Assessment",
+      "url": "https://www.shl.com/solutions/products/business-analyst-assessment/",
+      "test_type": "A",
+      "description": "Business analysis skills and aptitude",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Finance Assessment",
+      "url": "https://www.shl.com/solutions/products/finance-assessment/",
+      "test_type": "K",
+      "description": "Financial knowledge and skills test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Project Management Assessment",
+      "url": "https://www.shl.com/solutions/products/project-management-assessment/",
+      "test_type": "A",
+      "description": "Project management competency assessment",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ]
+    },
+    {
+      "name": "Call Center Assessment",
+      "url": "https://www.shl.com/solutions/products/call-center-assessment/",
+      "test_type": "A",
+      "description": "Call center competencies assessment",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Administrative Assessment",
+      "url": "https://www.shl.com/solutions/products/administrative-assessment/",
+      "test_type": "A",
+      "description": "Administrative skills and aptitude",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Team Leader Assessment",
+      "url": "https://www.shl.com/solutions/products/team-leader-assessment/",
+      "test_type": "P",
+      "description": "Team leadership potential assessment",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Manager",
+        "Team Leader"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Graduate Manager Assessment",
+      "url": "https://www.shl.com/solutions/products/graduate-manager-assessment/",
+      "test_type": "A",
+      "description": "Assessment for graduate management programs",
+      "duration_minutes": 75,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Graduate",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Verify Check",
+      "url": "https://www.shl.com/solutions/products/verify-check/",
+      "test_type": "A",
+      "description": "Cognitive ability screening test",
+      "duration_minutes": 12,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Occupational Entry Level Assessment",
+      "url": "https://www.shl.com/solutions/products/occupational-entry-level-assessment/",
+      "test_type": "A",
+      "description": "Entry level cognitive ability test",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Workplace Fundamentals",
+      "url": "https://www.shl.com/solutions/products/workplace-fundamentals/",
+      "test_type": "K",
+      "description": "Basic workplace skills assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Verify Mechanical Reasoning",
+      "url": "https://www.shl.com/solutions/products/verify-mechanical-reasoning/",
+      "test_type": "A",
+      "description": "Mechanical reasoning ability test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Diagrammatic Reasoning",
+      "url": "https://www.shl.com/solutions/products/diagrammatic-reasoning/",
+      "test_type": "A",
+      "description": "Diagrammatic reasoning ability test",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Abstract Reasoning",
+      "url": "https://www.shl.com/solutions/products/abstract-reasoning/",
+      "test_type": "A",
+      "description": "Abstract reasoning ability test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Numerical Test",
+      "url": "https://www.shl.com/solutions/products/numerical-test/",
+      "test_type": "A",
+      "description": "Numerical aptitude test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German",
+        "Italian",
+        "Dutch"
+      ]
+    },
+    {
+      "name": "Verbal Test",
+      "url": "https://www.shl.com/solutions/products/verbal-test/",
+      "test_type": "A",
+      "description": "Verbal aptitude test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German",
+        "Italian",
+        "Dutch"
+      ]
+    },
+    {
+      "name": "Inductive Reasoning Test",
+      "url": "https://www.shl.com/solutions/products/inductive-reasoning-test/",
+      "test_type": "A",
+      "description": "Inductive reasoning assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Deductive Reasoning Test",
+      "url": "https://www.shl.com/solutions/products/deductive-reasoning-test/",
+      "test_type": "A",
+      "description": "Deductive reasoning assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Cognitive Ability Test",
+      "url": "https://www.shl.com/solutions/products/cognitive-ability-test/",
+      "test_type": "A",
+      "description": "General cognitive ability assessment",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Situational Strengths Test",
+      "url": "https://www.shl.com/solutions/products/situational-strengths-test/",
+      "test_type": "S",
+      "description": "Situational judgment test for workplace scenarios",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Culture Fit",
+      "url": "https://www.shl.com/solutions/products/culture-fit/",
+      "test_type": "P",
+      "description": "Cultural alignment assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Motivation Assessment",
+      "url": "https://www.shl.com/solutions/products/motivation-assessment/",
+      "test_type": "P",
+      "description": "Workplace motivation profiling",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Behavioral Assessment",
+      "url": "https://www.shl.com/solutions/products/behavioral-assessment/",
+      "test_type": "P",
+      "description": "Workplace behavior assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Competency Assessment",
+      "url": "https://www.shl.com/solutions/products/competency-assessment/",
+      "test_type": "C",
+      "description": "Core competency evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Skills Assessment",
+      "url": "https://www.shl.com/solutions/products/skills-assessment/",
+      "test_type": "K",
+      "description": "General skills evaluation",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Knowledge Assessment",
+      "url": "https://www.shl.com/solutions/products/knowledge-assessment/",
+      "test_type": "K",
+      "description": "Domain knowledge testing",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Technical Assessment",
+      "url": "https://www.shl.com/solutions/products/technical-assessment/",
+      "test_type": "K",
+      "description": "Technical skills evaluation",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Programming Test",
+      "url": "https://www.shl.com/solutions/products/programming-test/",
+      "test_type": "K",
+      "description": "Programming skills test",
+      "duration_minutes": 60,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Software Testing Assessment",
+      "url": "https://www.shl.com/solutions/products/software-testing-assessment/",
+      "test_type": "K",
+      "description": "Software QA skills assessment",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Network Assessment",
+      "url": "https://www.shl.com/solutions/products/network-assessment/",
+      "test_type": "K",
+      "description": "Networking skills evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Security Assessment",
+      "url": "https://www.shl.com/solutions/products/security-assessment/",
+      "test_type": "K",
+      "description": "Cybersecurity knowledge test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Database Assessment",
+      "url": "https://www.shl.com/solutions/products/database-assessment/",
+      "test_type": "K",
+      "description": "Database skills evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Cloud Computing Assessment",
+      "url": "https://www.shl.com/solutions/products/cloud-computing-assessment/",
+      "test_type": "K",
+      "description": "Cloud technologies knowledge test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "DevOps Assessment",
+      "url": "https://www.shl.com/solutions/products/devops-assessment/",
+      "test_type": "K",
+      "description": "DevOps practices evaluation",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Data Science Assessment",
+      "url": "https://www.shl.com/solutions/products/data-science-assessment/",
+      "test_type": "K",
+      "description": "Data science skills test",
+      "duration_minutes": 50,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Machine Learning Assessment",
+      "url": "https://www.shl.com/solutions/products/machine-learning-assessment/",
+      "test_type": "K",
+      "description": "ML concepts and skills evaluation",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "AI Assessment",
+      "url": "https://www.shl.com/solutions/products/ai-assessment/",
+      "test_type": "K",
+      "description": "Artificial intelligence knowledge test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Business Intelligence Assessment",
+      "url": "https://www.shl.com/solutions/products/business-intelligence-assessment/",
+      "test_type": "K",
+      "description": "BI tools and concepts evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "SQL Assessment",
+      "url": "https://www.shl.com/solutions/products/sql-assessment/",
+      "test_type": "K",
+      "description": "SQL query skills test",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Java Assessment",
+      "url": "https://www.shl.com/solutions/products/java-assessment/",
+      "test_type": "K",
+      "description": "Java programming skills evaluation",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Python Assessment",
+      "url": "https://www.shl.com/solutions/products/python-assessment/",
+      "test_type": "K",
+      "description": "Python programming skills test",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "C# Assessment",
+      "url": "https://www.shl.com/solutions/products/c-sharp-assessment/",
+      "test_type": "K",
+      "description": "C# programming skills evaluation",
+      "duration_minutes": 45,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "JavaScript Assessment",
+      "url": "https://www.shl.com/solutions/products/javascript-assessment/",
+      "test_type": "K",
+      "description": "JavaScript skills test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "HTML CSS Assessment",
+      "url": "https://www.shl.com/solutions/products/html-css-assessment/",
+      "test_type": "K",
+      "description": "Web development fundamentals test",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Excel Assessment",
+      "url": "https://www.shl.com/solutions/products/excel-assessment/",
+      "test_type": "K",
+      "description": "Microsoft Excel skills evaluation",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "PowerPoint Assessment",
+      "url": "https://www.shl.com/solutions/products/powerpoint-assessment/",
+      "test_type": "K",
+      "description": "Presentation skills test",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Word Assessment",
+      "url": "https://www.shl.com/solutions/products/word-assessment/",
+      "test_type": "K",
+      "description": "Word processing skills evaluation",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Accounting Assessment",
+      "url": "https://www.shl.com/solutions/products/accounting-assessment/",
+      "test_type": "K",
+      "description": "Accounting knowledge test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Auditing Assessment",
+      "url": "https://www.shl.com/solutions/products/auditing-assessment/",
+      "test_type": "K",
+      "description": "Auditing skills evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Tax Assessment",
+      "url": "https://www.shl.com/solutions/products/tax-assessment/",
+      "test_type": "K",
+      "description": "Tax knowledge test",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Risk Assessment",
+      "url": "https://www.shl.com/solutions/products/risk-assessment/",
+      "test_type": "K",
+      "description": "Risk management evaluation",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Compliance Assessment",
+      "url": "https://www.shl.com/solutions/products/compliance-assessment/",
+      "test_type": "K",
+      "description": "Regulatory compliance test",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Legal Assessment",
+      "url": "https://www.shl.com/solutions/products/legal-assessment/",
+      "test_type": "K",
+      "description": "Legal knowledge evaluation",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "HR Assessment",
+      "url": "https://www.shl.com/solutions/products/hr-assessment/",
+      "test_type": "K",
+      "description": "Human resources skills test",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Recruitment Assessment",
+      "url": "https://www.shl.com/solutions/products/recruitment-assessment/",
+      "test_type": "K",
+      "description": "Recruiting skills evaluation",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Training Assessment",
+      "url": "https://www.shl.com/solutions/products/training-assessment/",
+      "test_type": "K",
+      "description": "Training and development test",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Change Management Assessment",
+      "url": "https://www.shl.com/solutions/products/change-management-assessment/",
+      "test_type": "K",
+      "description": "Change management knowledge",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Strategy Assessment",
+      "url": "https://www.shl.com/solutions/products/strategy-assessment/",
+      "test_type": "K",
+      "description": "Strategic thinking evaluation",
+      "duration_minutes": 40,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Manager",
+        "Executive"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Innovation Assessment",
+      "url": "https://www.shl.com/solutions/products/innovation-assessment/",
+      "test_type": "P",
+      "description": "Innovation competency test",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Problem Solving Assessment",
+      "url": "https://www.shl.com/solutions/products/problem-solving-assessment/",
+      "test_type": "A",
+      "description": "Problem solving abilities test",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Decision Making Assessment",
+      "url": "https://www.shl.com/solutions/products/decision-making-assessment/",
+      "test_type": "A",
+      "description": "Decision making skills evaluation",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Analytical Skills Test",
+      "url": "https://www.shl.com/solutions/products/analytical-skills-test/",
+      "test_type": "A",
+      "description": "Analytical thinking assessment",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French"
+      ]
+    },
+    {
+      "name": "Logical Reasoning Test",
+      "url": "https://www.shl.com/solutions/products/logical-reasoning-test/",
+      "test_type": "A",
+      "description": "Logical reasoning abilities",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Spatial Awareness Test",
+      "url": "https://www.shl.com/solutions/products/spatial-awareness-test/",
+      "test_type": "A",
+      "description": "Spatial awareness assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Technical"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Error Checking Test",
+      "url": "https://www.shl.com/solutions/products/error-checking-test/",
+      "test_type": "A",
+      "description": "Error detection abilities",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Attention to Detail Test",
+      "url": "https://www.shl.com/solutions/products/attention-to-detail-test/",
+      "test_type": "A",
+      "description": "Detail orientation assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Clerical Test",
+      "url": "https://www.shl.com/solutions/products/clerical-test/",
+      "test_type": "A",
+      "description": "Clerical abilities test",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Filing Test",
+      "url": "https://www.shl.com/solutions/products/filing-test/",
+      "test_type": "A",
+      "description": "Filing and data entry assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Keyboard Skills Test",
+      "url": "https://www.shl.com/solutions/products/keyboard-skills-test/",
+      "test_type": "K",
+      "description": "Typing speed and accuracy",
+      "duration_minutes": 10,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Data Entry Test",
+      "url": "https://www.shl.com/solutions/products/data-entry-test/",
+      "test_type": "K",
+      "description": "Data entry speed and accuracy",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Speed Test",
+      "url": "https://www.shl.com/solutions/products/speed-test/",
+      "test_type": "A",
+      "description": "Information processing speed",
+      "duration_minutes": 10,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Accuracy Test",
+      "url": "https://www.shl.com/solutions/products/accuracy-test/",
+      "test_type": "A",
+      "description": "Work accuracy assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Memory Test",
+      "url": "https://www.shl.com/solutions/products/memory-test/",
+      "test_type": "A",
+      "description": "Working memory assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": true,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Personality Questionnaire",
+      "url": "https://www.shl.com/solutions/products/personality-questionnaire/",
+      "test_type": "P",
+      "description": "Comprehensive personality inventory",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "French",
+        "German"
+      ]
+    },
+    {
+      "name": "Behavioral Personality Test",
+      "url": "https://www.shl.com/solutions/products/behavioral-personality-test/",
+      "test_type": "P",
+      "description": "Behavioral style assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "DISC Assessment",
+      "url": "https://www.shl.com/solutions/products/disc-assessment/",
+      "test_type": "P",
+      "description": "DISC behavioral styles",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "MBTI Assessment",
+      "url": "https://www.shl.com/solutions/products/mbti-assessment/",
+      "test_type": "P",
+      "description": "Myers-Briggs personality type",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Emotional Intelligence Test",
+      "url": "https://www.shl.com/solutions/products/emotional-intelligence-test/",
+      "test_type": "P",
+      "description": "EQ assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Assertiveness Test",
+      "url": "https://www.shl.com/solutions/products/assertiveness-test/",
+      "test_type": "P",
+      "description": "Assertiveness style assessment",
+      "duration_minutes": 15,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Conflict Resolution Test",
+      "url": "https://www.shl.com/solutions/products/conflict-resolution-test/",
+      "test_type": "P",
+      "description": "Conflict management skills",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Time Management Test",
+      "url": "https://www.shl.com/solutions/products/time-management-test/",
+      "test_type": "P",
+      "description": "Time management assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Stress Management Test",
+      "url": "https://www.shl.com/solutions/products/stress-management-test/",
+      "test_type": "P",
+      "description": "Stress handling assessment",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Teamwork Assessment",
+      "url": "https://www.shl.com/solutions/products/teamwork-assessment/",
+      "test_type": "P",
+      "description": "Team collaboration skills",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Communication Skills Test",
+      "url": "https://www.shl.com/solutions/products/communication-skills-test/",
+      "test_type": "P",
+      "description": "Communication abilities assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "All Levels"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ]
+    },
+    {
+      "name": "Presentation Skills Test",
+      "url": "https://www.shl.com/solutions/products/presentation-skills-test/",
+      "test_type": "P",
+      "description": "Presentation abilities evaluation",
+      "duration_minutes": 20,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Negotiation Skills Test",
+      "url": "https://www.shl.com/solutions/products/negotiation-skills-test/",
+      "test_type": "P",
+      "description": "Negotiation abilities assessment",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Customer Skills Test",
+      "url": "https://www.shl.com/solutions/products/customer-skills-test/",
+      "test_type": "P",
+      "description": "Customer service skills",
+      "duration_minutes": 25,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Entry",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Sales Skills Test",
+      "url": "https://www.shl.com/solutions/products/sales-skills-test/",
+      "test_type": "P",
+      "description": "Sales competencies assessment",
+      "duration_minutes": 30,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Sales",
+        "Professional"
+      ],
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "name": "Marketing Skills Test",
+      "url": "https://www.shl.com/solutions/products/marketing-skills-test/",
+      "test_type": "K",
+      "description": "Marketing knowledge test",
+      "duration_minutes": 35,
+      "remote_testing": true,
+      "adaptive": false,
+      "job_levels": [
+        "Professional",
+        "Manager"
+      ],
+      "languages": [
+        "English"
+      ]
+    }
+  ]
+}

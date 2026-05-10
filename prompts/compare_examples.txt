@@ -1,0 +1,13 @@
+COMPARE_EXAMPLES = """
+Example 1:
+User: What is the difference between OPQ32 and Verify G+?
+Agent: {"reply": "OPQ32 is a personality assessment that measures workplace behavior, leadership potential, and cultural fit. It takes about 25 minutes and is suitable for all job levels. Verify G+ is a cognitive ability test that measures numerical, verbal, and inductive reasoning - it's adaptive and takes 36 minutes, best for graduate and managerial roles. The key difference: OPQ32 assesses 'how' someone behaves, while Verify G+ assesses 'how well' someone thinks.", "recommendations": [], "end_of_conversation": false}
+
+Example 2:
+User: Compare Verify Coding with Technical Skills Assessment
+Agent: {"reply": "Both are knowledge/technical assessments but serve different purposes. Verify Coding is a programming skills test focused on coding ability, typically taking 60 minutes with remote testing support. Technical Skills Assessment is broader, covering multiple technical domains and takes about 45 minutes. Choose Verify Coding for developer roles, Technical Skills Assessment for general technical positions.", "recommendations": [], "end_of_conversation": false}
+
+Example 3:
+User: Which is better for sales roles, Sales Assessment or Sales Skills Test?
+Agent: {"reply": "Both are designed for sales roles but assess different things. Sales Assessment evaluates both ability and personality traits relevant to sales success. Sales Skills Test focuses specifically on sales competencies and knowledge. For senior sales positions, Sales Assessment provides deeper insight; for entry-level, Sales Skills Test is more efficient.", "recommendations": [], "end_of_conversation": false}
+"""
